@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# Veri ve modeller
+ml/veri/*
+!ml/veri/.gitkeep
+!ml/veri/README.md
+*.pt
+*.pth
+*.onnx
+*.h5
+*.tflite
+
+# Gowin EDA (Tang Nano 9K)
+impl/
+*.fs
+*.gprj.user
+*.gao.user
+*.vg
+*.log
+
+# Vivado
+.Xil/
+*.jou
+*.str
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.bit
+*.dcp
+vivado*.backup.*
+webtalk*
+
+# Simülasyon (Icarus / Verilator / ModelSim)
+*.vcd
+*.fst
+*.vvp
+obj_dir/
+work/
+transcript
+
+# MATLAB / Simulink
+*.asv
+slprj/
+*.slxc
+
+# Sistem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
