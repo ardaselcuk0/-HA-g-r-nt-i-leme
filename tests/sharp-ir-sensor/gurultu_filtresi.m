@@ -109,11 +109,13 @@ end
 % =====================================================================
 function y = nedensel_medyan(x, N)
 % Son N ornegin medyani (gecmise bakar). N = 1 ise filtre yok.
+% Baslangicta pencere ilk ornekle doldurulur; boylece pencere hep N
+% elemanlidir ve sonuc hep tamsayidir (ir_filtre.h ile ayni davranis).
 y = x;
 if N <= 1, return; end
+xp = [repmat(x(1), N - 1, 1); x(:)];
 for i = 1:numel(x)
-    a = max(1, i - N + 1);
-    y(i) = median(x(a:i));
+    y(i) = median(xp(i:i + N - 1));
 end
 end
 
