@@ -64,6 +64,16 @@ Kontrolcü daha agresif ayarlandığında (ωc = 14 rad/s):
 - EMA(1/4): büyüyerek salınıyor
 - Medyan(3)+EMA(1/4) ve Medyan(5)+EMA(1/8): **kararsız** (drone kontrolü kaybeder)
 
+## Görsel demo: drone düellosu
+
+```matlab
+drone_duello            % agresif kontrolcü (14 rad/s): 3 drone yan yana
+drone_duello(14, true)  % ayrıca drone_duello.mp4 olarak kaydeder
+drone_duello(4.4)       % yavaş kontrolcü: üçü de kararlı, fark motor titreşiminde
+```
+
+Aynı PD kontrolcü, tek fark sensör filtresi. 14 rad/s'de filtresiz ve Medyan(3)'lü drone 20 cm'ye oturuyor; Medyan(5)+EMA(1/8)'li drone yaklaşık 1,4 s'de kontrolü kaybedip yere çakılıyor. Pervanelerin titremesi, motor komutundaki ani değişimlerle orantılı.
+
 ## Çıkarımlar
 
 1. **Filtre ve kontrolcü birlikte tasarlanmalı.** Filtre tek başına "iyi" ya da "kötü" değildir. Şu anki filtre (Medyan(3)+EMA(1/4)) 0,7 Hz'e kadar olan bir irtifa döngüsü için uygun, daha hızlısı için fazla gecikmeli.
