@@ -53,7 +53,7 @@ for k = 1:3
     hold on; axis([-12 12 -2 40]); set(gca, 'XTick', []);
     fill([-12 12 12 -12], [-2 -2 0 0], [0.55 0.45 0.35], 'EdgeColor', 'none');   % zemin
     plot([-12 12], [hedef hedef], 'k--');
-    text(-11.5, hedef + 1.2, 'hedef 20 cm', 'FontSize', 9);
+    text(-11.5, hedef - 1.8, 'hedef 20 cm', 'FontSize', 9);    % pervanelerin altinda kalsin
     kol(k)  = plot([-7 7], [10 10], '-', 'Color', [0.2 0.2 0.2], 'LineWidth', 3);
     govde(k) = plot(0, 10, 's', 'MarkerSize', 16, 'MarkerFaceColor', renk(k, :), 'MarkerEdgeColor', 'k');
     pL(k) = plot([-9.5 -4.5], [11 11], '-', 'Color', renk(k, :), 'LineWidth', 4);
