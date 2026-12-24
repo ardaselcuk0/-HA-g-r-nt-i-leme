@@ -2,7 +2,7 @@
 
 TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projesi. Sivil bir İHA senaryosu (ör. tarım alanı izleme, arama-kurtarma) için kameradan gelen görüntünün FPGA üzerinde gerçek zamanlı işlenmesi ve bu çıktıyla çalışan bir takip/konumlama kontrolcüsünün tasarlanması amaçlanır. Süre: 12 ay.
 
-> Ana tema ve araştırma sorusu tartışılıyor: [#11](https://github.com/ardaselcuk0/-HA-g-r-nt-i-leme/issues/11). Başvuru takvimi bir sonraki 2209-A çağrısına göre güncellenecek: [#10](https://github.com/ardaselcuk0/-HA-g-r-nt-i-leme/issues/10).
+> Ana tema ve araştırma sorusu tartışılıyor: [#11](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues/11). Başvuru takvimi bir sonraki 2209-A çağrısına göre güncellenecek: [#10](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues/10).
 
 **Donanım:** Sipeed Tang Nano 9K (GW1NR-9), Arduino Nano, Sharp GP2Y0A41SK0F IR mesafe sensörü
 **Araçlar:** Gowin EDA, Icarus Verilog, MATLAB / Octave, Arduino IDE
@@ -14,8 +14,8 @@ TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projesi. Sivil bir İHA s
 | 2.2 Fizibilite | Tang Nano 9K kaynak hesabı: klasik görüntü işleme sığıyor, tam kare CNN sığmıyor, 32×32 ROI sınıflandırıcı sığıyor | Tamamlandı | [docs/fizibilite](docs/fizibilite/tang_nano_9k_fizibilite.md) |
 | 5.2 Ağırlık merkezi bloğu | `centroid.v`: akış halinde eşikleme + hedef merkezi, MATLAB modeliyle bit bit karşılaştırma testi var | Simülasyonda doğrulandı | [tests/centroid](tests/centroid/README.md) |
 | 5.5 HIL düzeneği | Kamera yokken MATLAB → UART → FPGA → MATLAB test zinciri | Simülasyon testi hazır, kartta denenmedi | [tests/hil](tests/hil/README.md) |
-| Sensör testi | Sharp IR ham sinyal kaydı, gürültü filtresi (medyan 3 + EMA 1/4), Arduino kayıt programı | Kalibrasyon bekliyor ([#9](https://github.com/ardaselcuk0/-HA-g-r-nt-i-leme/issues/9)) | [tests/sharp-ir-sensor](tests/sharp-ir-sensor/README.md) |
-| 6.1 İrtifa modeli | Sensör ve filtre gecikmesinin irtifa döngüsünün kararlılığına etkisi | Varsayımsal parametrelerle ([#8](https://github.com/ardaselcuk0/-HA-g-r-nt-i-leme/issues/8)) | [control/irtifa_modeli](control/irtifa_modeli/README.md) |
+| Sensör testi | Sharp IR ham sinyal kaydı, gürültü filtresi (medyan 3 + EMA 1/4), Arduino kayıt programı | Kalibrasyon bekliyor ([#9](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues/9)) | [tests/sharp-ir-sensor](tests/sharp-ir-sensor/README.md) |
+| 6.1 İrtifa modeli | Sensör ve filtre gecikmesinin irtifa döngüsünün kararlılığına etkisi | Varsayımsal parametrelerle ([#8](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues/8)) | [control/irtifa_modeli](control/irtifa_modeli/README.md) |
 | 3 Simülasyon ortamı | Gazebo / AirSim | Başlanmadı | `sim/` |
 | 4 Görüntü işleme ve ML | Veri seti, hafif model | Başlanmadı | `ml/` |
 
@@ -106,10 +106,10 @@ irtifa_analizi_calistir
 
 ## Nasıl katkı verilir
 
-1. Repoyu klonlayın: `git clone https://github.com/ardaselcuk0/-HA-g-r-nt-i-leme.git`
+1. Repoyu klonlayın: `git clone https://github.com/fpga-uav-team/fpga-uav-image-processing.git`
 2. Her görev için ayrı dal açın, dal adına WBS numarasını yazın: `git checkout -b 5.2-sobel-filtre`
 3. Küçük ve açıklamalı commit'ler atın: `5.2: sobel kenar bulma bloğu eklendi`
 4. İşiniz bitince `main` dalına pull request açın, en az bir ekip arkadaşı inceledikten sonra birleştirin.
 5. Sentez çıktıları, büyük veri setleri ve model ağırlıkları repoya eklenmez (`.gitignore` bunları dışarıda tutar).
 6. Görev durumlarını aylık toplantıda Excel dosyasındaki "Görevler" sayfasında güncelleyin.
-7. Açık işler ve sorular için [Issues](https://github.com/ardaselcuk0/-HA-g-r-nt-i-leme/issues) sayfasını kullanın.
+7. Açık işler ve sorular için [Issues](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues) sayfasını kullanın.

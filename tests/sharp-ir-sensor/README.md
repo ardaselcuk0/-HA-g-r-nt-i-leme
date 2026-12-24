@@ -8,7 +8,7 @@ Bağlantı: Vcc → 5V, GND → GND, Vo → A0. Vcc–GND arasında, sensöre ya
 
 1. **Ham sinyal:** `hareket_5_25cm.csv`, el 5–25 cm arasında ileri geri hareket ettirilirken 10 ms aralıkla alınmış 112 saniyelik kayıt (11233 örnek, sütunlar `t_ms,adc`). `Sinyal.m` bu kaydı voltaj olarak çizer, `Sinyal.pdf` çıktısıdır.
 2. **Filtre:** [FILTRE.md](FILTRE.md). Medyan(3) + EMA(1/4), yaklaşık 40 ms gecikme.
-3. **Kalibrasyon:** [KALIBRASYON.md](KALIBRASYON.md). 4–30 cm arası 14 kayıt, ADC → mm dönüşümü. Kayıtlar henüz alınmadı ([#9](https://github.com/ardaselcuk0/-HA-g-r-nt-i-leme/issues/9)).
+3. **Kalibrasyon:** [KALIBRASYON.md](KALIBRASYON.md). 4–30 cm arası 14 kayıt, ADC → mm dönüşümü. Kayıtlar henüz alınmadı ([#9](https://github.com/fpga-uav-team/fpga-uav-image-processing/issues/9)).
 
 ## Dosyalar
 
