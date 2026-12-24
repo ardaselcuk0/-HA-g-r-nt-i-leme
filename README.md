@@ -36,9 +36,8 @@ TÜBİTAK 2209-A Üniversite Öğrencileri Araştırma Projesi. Sivil bir İHA s
 
 | Rol | Kişi | Sorumluluk |
 |---|---|---|
-| Kontrol / Simülasyon | Arda | Proje koordinasyonu, başvuru metni, simülasyon ortamı, İHA dinamik modeli, kontrolcü tasarımı |
-| FPGA Donanım | EE-1 | Kart kurulumu, kamera arayüzü, Verilog ön işleme ve ML çıkarım blokları, sentez ve zamanlama, HIL düzeneği |
-| Görüntü İşleme / ML | EE-2 | Veri seti, OpenCV prototipi, hafif model ve nicemleme, doğruluk/hız karşılaştırması, poster ve demo |
+| Kontrol / Simülasyon | Arda | Proje koordinasyonu, başvuru metni, simülasyon ortamı, İHA dinamik modeli, kontrolcü tasarımı, veri seti, PC-FPGA doğruluk/hız karşılaştırması |
+| FPGA / ML | İlayda | Kart kurulumu, kamera arayüzü, Verilog ön işleme ve ML çıkarım blokları, sentez ve zamanlama, HIL düzeneği, OpenCV prototipi, hafif model ve nicemleme, poster ve demo |
 
 ## İş paketleri
 
