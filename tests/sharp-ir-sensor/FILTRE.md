@@ -41,3 +41,18 @@ Betik 20 farklı (N, α) birleşimini dener ve hepsinin sonucunu tablo halinde y
 ## Sonraki adım: kalibrasyon
 
 Bilinen mesafelerde (örneğin 4, 6, 8, … 30 cm) birer sabit kayıt alınırsa gerilim–mesafe eğrisi uydurulabilir. Datasheet'e göre çıkış yaklaşık olarak 1/mesafe ile doğrusaldır. Aynı kayıtlar filtre performansını farklı mesafelerde de gösterir.
+
+## Arduino / C gerçeklemesi
+
+Filtrenin C hali `arduino/sharp_ir_kayit/ir_filtre.h` dosyasında. PC'de test edilip MATLAB modeliyle karşılaştırıldı:
+
+```bash
+cd tests/sharp-ir-sensor
+gcc -O2 -I../../arduino/sharp_ir_kayit -o ir_filtre_test ir_filtre_test.c
+./ir_filtre_test hareket_5_25cm.csv c_cikis.txt
+```
+```matlab
+filtre_c_karsilastir('c_cikis.txt')   % GECTI: 11233 örneğin hepsi bit bit aynı
+```
+
+Kalibrasyon adımları için: `KALIBRASYON.md`
